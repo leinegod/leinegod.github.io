@@ -11,7 +11,7 @@
       "segmentId": "intro",
       "kind": "intro",
       "textHash": "c6d6528da9dc8cc2",
-      "audioRelPath": "/media/2026-12-28/audio/intro.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/intro.mp3",
       "durationMs": 6024,
       "startMs": 0,
       "captions": [
@@ -37,7 +37,7 @@
       "kind": "item",
       "itemIndex": 0,
       "textHash": "e44ce3dcd70255a0",
-      "audioRelPath": "/media/2026-12-28/audio/item-0.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/item-0.mp3",
       "durationMs": 11208,
       "startMs": 6274,
       "captions": [
@@ -78,7 +78,7 @@
       "kind": "item",
       "itemIndex": 1,
       "textHash": "36265fc2eb3a8f34",
-      "audioRelPath": "/media/2026-12-28/audio/item-1.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/item-1.mp3",
       "durationMs": 12216,
       "startMs": 17732,
       "captions": [
@@ -129,7 +129,7 @@
       "kind": "item",
       "itemIndex": 2,
       "textHash": "d2fe0b498345ceb5",
-      "audioRelPath": "/media/2026-12-28/audio/item-2.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/item-2.mp3",
       "durationMs": 10464,
       "startMs": 30198,
       "captions": [
@@ -170,7 +170,7 @@
       "kind": "item",
       "itemIndex": 3,
       "textHash": "2f792240fa1b72cf",
-      "audioRelPath": "/media/2026-12-28/audio/item-3.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/item-3.mp3",
       "durationMs": 11712,
       "startMs": 40912,
       "captions": [
@@ -210,7 +210,7 @@
       "segmentId": "outro",
       "kind": "outro",
       "textHash": "a63416ead4a3ed97",
-      "audioRelPath": "/media/2026-12-28/audio/outro.mp3",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-YunxiNeural/outro.mp3",
       "durationMs": 7872,
       "startMs": 52874,
       "captions": [

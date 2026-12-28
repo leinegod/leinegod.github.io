@@ -1,0 +1,245 @@
+{
+  "fps": 30,
+  "totalDurationMs": 61902,
+  "bgmFile": "tech-ambient-lite.wav",
+  "bgmVolume": 0.12,
+  "voice": "zh-CN-XiaoyiNeural",
+  "rate": "+12%",
+  "provider": "edge",
+  "segments": [
+    {
+      "segmentId": "intro",
+      "kind": "intro",
+      "textHash": "c3db737530b10d50",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/intro.mp3",
+      "durationMs": 6288,
+      "startMs": 0,
+      "captions": [
+        {
+          "text": "AI 圈今天直接变天",
+          "startMs": 0,
+          "endMs": 2045
+        },
+        {
+          "text": "免费工具追平旗舰模型",
+          "startMs": 2045,
+          "endMs": 4383
+        },
+        {
+          "text": "打工人省一半时间",
+          "startMs": 4383,
+          "endMs": 6288
+        }
+      ]
+    },
+    {
+      "segmentId": "item-0",
+      "kind": "item",
+      "itemIndex": 0,
+      "textHash": "4c070377fdd907d8",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/item-0.mp3",
+      "durationMs": 11904,
+      "startMs": 6538,
+      "captions": [
+        {
+          "text": "第一条",
+          "startMs": 0,
+          "endMs": 799
+        },
+        {
+          "text": "OpenAI 把实时语音",
+          "startMs": 799,
+          "endMs": 2827
+        },
+        {
+          "text": "接口价格直接砍半",
+          "startMs": 2827,
+          "endMs": 4676
+        },
+        {
+          "text": "延迟压到三百毫秒内",
+          "startMs": 4676,
+          "endMs": 6735
+        },
+        {
+          "text": "以后做实时口语陪练和语音客服",
+          "startMs": 6735,
+          "endMs": 9845
+        },
+        {
+          "text": "成本几乎降到白菜价",
+          "startMs": 9845,
+          "endMs": 11904
+        }
+      ]
+    },
+    {
+      "segmentId": "item-1",
+      "kind": "item",
+      "itemIndex": 1,
+      "textHash": "4f1242a46aa7ec70",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/item-1.mp3",
+      "durationMs": 11592,
+      "startMs": 18692,
+      "captions": [
+        {
+          "text": "第二条",
+          "startMs": 0,
+          "endMs": 737
+        },
+        {
+          "text": "新一代 Cursor 类编程工",
+          "startMs": 737,
+          "endMs": 3102
+        },
+        {
+          "text": "具开始支持全仓库联动修改",
+          "startMs": 3102,
+          "endMs": 5583
+        },
+        {
+          "text": "你只要用中文说需求",
+          "startMs": 5583,
+          "endMs": 7483
+        },
+        {
+          "text": "它就能自己查文件",
+          "startMs": 7483,
+          "endMs": 9189
+        },
+        {
+          "text": "改逻辑",
+          "startMs": 9189,
+          "endMs": 9926
+        },
+        {
+          "text": "补测试",
+          "startMs": 9926,
+          "endMs": 10663
+        },
+        {
+          "text": "效率翻倍",
+          "startMs": 10663,
+          "endMs": 11592
+        }
+      ]
+    },
+    {
+      "segmentId": "item-2",
+      "kind": "item",
+      "itemIndex": 2,
+      "textHash": "50ae1626bf3ab126",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/item-2.mp3",
+      "durationMs": 10704,
+      "startMs": 30534,
+      "captions": [
+        {
+          "text": "第三条",
+          "startMs": 0,
+          "endMs": 771
+        },
+        {
+          "text": "DeepSeek 生态的轻量",
+          "startMs": 771,
+          "endMs": 2952
+        },
+        {
+          "text": "开源模型在社区爆火",
+          "startMs": 2952,
+          "endMs": 4941
+        },
+        {
+          "text": "不用买昂贵显卡",
+          "startMs": 4941,
+          "endMs": 6524
+        },
+        {
+          "text": "普通笔记本断网就能跑",
+          "startMs": 6524,
+          "endMs": 8716
+        },
+        {
+          "text": "处理敏感文档更安心",
+          "startMs": 8716,
+          "endMs": 10704
+        }
+      ]
+    },
+    {
+      "segmentId": "item-3",
+      "kind": "item",
+      "itemIndex": 3,
+      "textHash": "0fcfbdc3166488cb",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/item-3.mp3",
+      "durationMs": 11472,
+      "startMs": 41488,
+      "captions": [
+        {
+          "text": "第四条",
+          "startMs": 0,
+          "endMs": 767
+        },
+        {
+          "text": "硅谷越来越多十人小团队开",
+          "startMs": 767,
+          "endMs": 3352
+        },
+        {
+          "text": "始用智能体代替重复流程",
+          "startMs": 3352,
+          "endMs": 5735
+        },
+        {
+          "text": "周报整理",
+          "startMs": 5735,
+          "endMs": 6704
+        },
+        {
+          "text": "客户跟进自动完成",
+          "startMs": 6704,
+          "endMs": 8481
+        },
+        {
+          "text": "早一步上手就多一份职场护城河",
+          "startMs": 8481,
+          "endMs": 11472
+        }
+      ]
+    },
+    {
+      "segmentId": "outro",
+      "kind": "outro",
+      "textHash": "84ff71849e61c87e",
+      "audioRelPath": "/media/2026-12-28/audio/zh-CN-XiaoyiNeural/outro.mp3",
+      "durationMs": 7992,
+      "startMs": 53210,
+      "captions": [
+        {
+          "text": "点个关注",
+          "startMs": 0,
+          "endMs": 1004
+        },
+        {
+          "text": "明天同一时间继续带",
+          "startMs": 1004,
+          "endMs": 3054
+        },
+        {
+          "text": "你听懂 AI 新变化",
+          "startMs": 3054,
+          "endMs": 4937
+        },
+        {
+          "text": "你觉得哪条最实用？",
+          "startMs": 4937,
+          "endMs": 6987
+        },
+        {
+          "text": "评论区见",
+          "startMs": 6987,
+          "endMs": 7992
+        }
+      ]
+    }
+  ]
+}

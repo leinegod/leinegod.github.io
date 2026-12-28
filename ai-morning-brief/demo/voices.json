@@ -1,0 +1,9 @@
+{
+  "defaultVoice": "zh-CN-YunxiNeural",
+  "voices": [
+    "zh-CN-XiaoxiaoNeural",
+    "zh-CN-XiaoyiNeural",
+    "zh-CN-YunjianNeural",
+    "zh-CN-YunxiNeural"
+  ]
+}
