@@ -35,6 +35,15 @@
   .card .meta { margin-top: 10px; font-size: 0.85rem; color: var(--accent2); }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
+  .card-foot { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .card-foot .meta { margin-top: 0; }
+  .btn-launch {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 600;
+    background: rgba(88, 166, 255, 0.14); color: var(--accent);
+    border: 1px solid rgba(88, 166, 255, 0.45); transition: background 0.15s, border-color 0.15s;
+  }
+  .btn-launch:hover { background: rgba(88, 166, 255, 0.25); border-color: var(--accent); text-decoration: none; }
   footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
 </style>
 </head>
@@ -68,9 +77,12 @@
   </div>
 
   <div class="card">
-    <h3>AI 早报自动化工作台</h3>
+    <h3><a href="./ai-morning-brief/">AI 早报自动化工作台</a></h3>
     <p>AI 找素材、写带解读的脚本，本地工具配音、字幕、成片，我负责审核和发布。定位是资讯解读而非搬运，发布标注 AI 生成。</p>
-    <p class="meta">自动化流水线 · 本地 TTS · 进行中</p>
+    <div class="card-foot">
+      <p class="meta">自动化流水线 · Remotion · 本地 TTS · 已上线</p>
+      <a class="btn-launch" href="./ai-morning-brief/">进入工作台 →</a>
+    </div>
   </div>
 
   <div class="card">
