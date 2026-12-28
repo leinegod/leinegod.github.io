@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-28",
+  "episodeNumber": 1,
+  "channelName": "AI早报",
+  "slogan": "每天60秒，听懂AI新变化",
+  "theme": "dark-cyber",
+  "hookTitle": "AI 圈今天连炸 4 个大新闻",
+  "hookNarration": "AI 圈今天直接变天，免费工具追平旗舰模型，打工人省一半时间。",
+  "items": [
+    {
+      "id": "mock-1",
+      "category": "大模型",
+      "sourceName": "OpenAI",
+      "headline": "多模态实时语音再度降价",
+      "bulletPoints": [
+        "接口调用成本直接下调 50%",
+        "响应延迟压到 300 毫秒以内"
+      ],
+      "impactLine": "个人开发者也能低成本做 AI 语音助手。",
+      "narration": "第一条，OpenAI 把实时语音接口价格直接砍半，延迟压到三百毫秒内。以后做实时口语陪练和语音客服，成本几乎降到白菜价。",
+      "accentKeyword": "砍半"
+    },
+    {
+      "id": "mock-2",
+      "category": "AI工具",
+      "sourceName": "量子位",
+      "headline": "AI 编程助手支持全项目重构",
+      "bulletPoints": [
+        "一次理解上千个关联代码文件",
+        "自动生成修复方案与单元测试"
+      ],
+      "impactLine": "不会写代码也能更快做出小工具原型。",
+      "narration": "第二条，新一代 Cursor 类编程工具开始支持全仓库联动修改。你只要用中文说需求，它就能自己查文件、改逻辑、补测试，效率翻倍。",
+      "accentKeyword": "全仓库"
+    },
+    {
+      "id": "mock-3",
+      "category": "开源",
+      "sourceName": "Hacker News",
+      "headline": "轻量开源模型登上本地榜首",
+      "bulletPoints": [
+        "普通笔记本电脑即可流畅运行",
+        "中文写作与推理能力大幅跃升"
+      ],
+      "impactLine": "企业内部隐私数据不用再上传云端。",
+      "narration": "第三条，DeepSeek 生态的轻量开源模型在社区爆火。不用买昂贵显卡，普通笔记本断网就能跑，处理敏感文档更安心。",
+      "accentKeyword": "断网就能跑"
+    },
+    {
+      "id": "mock-4",
+      "category": "职场趋势",
+      "sourceName": "TechCrunch",
+      "headline": "海外团队全面启用 Agent 协作",
+      "bulletPoints": [
+        "周报、会议纪要与邮件全自动流转",
+        "小团队产出效率比去年提升 3 倍"
+      ],
+      "impactLine": "今年最值钱的能力是学会拆解工作流。",
+      "narration": "第四条，硅谷越来越多十人小团队开始用智能体代替重复流程。周报整理、客户跟进自动完成，早一步上手就多一份职场护城河。",
+      "accentKeyword": "智能体"
+    }
+  ],
+  "outroNarration": "点个关注，明天同一时间继续带你听懂 AI 新变化。你觉得哪条最实用？评论区见。",
+  "outroQuestion": "今天这 4 条里，你最想先用哪个工具？",
+  "coverHeadline": "AI 早报\n职场人必看",
+  "coverSubline": "2026-12-28 · 4 条硬核热点 70 秒听懂",
+  "douyinCopy": {
+    "title": "AI圈今天变天！免费工具追平旗舰，打工人省一半时间",
+    "description": "70 秒听懂今天 4 条最值得关注的 AI 新变化：语音 API 价格砍半、全项目 AI 编程、笔记本本地开源模型、小团队 Agent 自动化。",
+    "hashtags": [
+      "AI早报",
+      "人工智能",
+      "AI工具",
+      "科技热点",
+      "打工人效率"
+    ]
+  },
+  "channelsCopy": {
+    "title": "每日 AI 早报：4 个正在改变职场效率的新变化",
+    "description": "今天精选 4 条最接地气的 AI 资讯，帮你在碎片时间快速跟上技术趋势，不讲黑话只讲和你有关的影响。转发给需要的同事一起看。",
+    "hashtags": [
+      "AI早报",
+      "人工智能",
+      "职场效率",
+      "前沿科技"
+    ]
+  }
+}

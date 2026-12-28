@@ -1,0 +1,142 @@
+{
+  "channel": {
+    "channelName": "AI早报",
+    "slogan": "每天60秒，听懂AI新变化",
+    "defaultTheme": "dark-cyber",
+    "defaultVoice": "zh-CN-YunxiNeural",
+    "defaultRate": "+12%",
+    "bgmFile": "tech-ambient.wav",
+    "bgmVolume": 0.12,
+    "targetItemCount": 4
+  },
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI 官方博客",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "lang": "en",
+      "weight": 1.35,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI 博客",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "lang": "en",
+      "weight": 1.25,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "lang": "en",
+      "weight": 1.15,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "theverge-ai",
+      "name": "The Verge AI",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "lang": "en",
+      "weight": 1.1,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "arstechnica-ai",
+      "name": "Ars Technica AI",
+      "type": "rss",
+      "url": "https://arstechnica.com/ai/feed/",
+      "lang": "en",
+      "weight": 1.05,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News AI",
+      "type": "hn",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&query=AI&hitsPerPage=30",
+      "lang": "en",
+      "weight": 1.1,
+      "enabled": true,
+      "filterAiOnly": true
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "type": "rss",
+      "url": "https://www.qbitai.com/feed",
+      "lang": "zh",
+      "weight": 1.2,
+      "enabled": true,
+      "filterAiOnly": false
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "type": "rss",
+      "url": "https://36kr.com/feed",
+      "lang": "zh",
+      "weight": 1,
+      "enabled": true,
+      "filterAiOnly": true
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "type": "rss",
+      "url": "https://sspai.com/feed",
+      "lang": "zh",
+      "weight": 0.9,
+      "enabled": true,
+      "filterAiOnly": true
+    }
+  ],
+  "pronunciation": {
+    "Anthropic": "安索匹克",
+    "Claude": "克劳德",
+    "DeepSeek": "深度求索",
+    "OpenAI": "Open A I",
+    "ChatGPT": "Chat G P T",
+    "GPT-4o": "G P T 四 O",
+    "GPT-5": "G P T 五",
+    "Gemini": "杰米尼",
+    "Cursor": "科瑟",
+    "Sora": "索拉",
+    "Veo": "维奥",
+    "Agent": "智能体",
+    "Agents": "智能体",
+    "GitHub": "吉特哈布",
+    "HuggingFace": "抱抱脸",
+    "NVIDIA": "英伟达",
+    "Nvidia": "英伟达",
+    "Ollama": "欧拉玛",
+    "Qwen": "通义千问",
+    "Llama": "拉玛",
+    "API": "A P I",
+    "SDK": "S D K",
+    "IDE": "I D E",
+    "MCP": "M C P",
+    "RAG": "R A G",
+    "LLM": "大模型",
+    "Token": "词元",
+    "GPU": "G P U"
+  },
+  "env": {
+    "hasLlmKey": false,
+    "llmBaseUrl": "https://api.deepseek.com/v1",
+    "llmModel": "deepseek-chat",
+    "ttsProvider": "edge",
+    "edgeTtsVoice": "zh-CN-YunxiNeural",
+    "edgeTtsRate": "+12%"
+  }
+}

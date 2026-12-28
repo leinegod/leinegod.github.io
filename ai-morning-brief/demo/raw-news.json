@@ -1,0 +1,103 @@
+{
+  "fetchedAt": "2026-12-28T07:30:00.000Z",
+  "sources": [
+    {
+      "id": "openai-news",
+      "name": "OpenAI 官方博客",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI 博客",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News AI",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "ok": true,
+      "count": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "demo-1",
+      "title": "OpenAI Announces 50% Price Cut for Realtime Voice API",
+      "summary": "接口调用成本直接下调 50%，响应延迟压到 300 毫秒以内，更适合口语陪练与实时客服场景。",
+      "url": "https://openai.com/news/",
+      "sourceName": "OpenAI 官方博客",
+      "sourceLang": "en",
+      "publishedAt": "2026-12-28T06:20:00.000Z",
+      "score": 13.5,
+      "selected": true
+    },
+    {
+      "id": "demo-2",
+      "title": "新一代 AI 编程助手支持全仓库联动重构与自动补测试",
+      "summary": "一次理解上千个关联代码文件，开发者可用中文描述需求并自动生成修复方案与单元测试。",
+      "url": "https://www.qbitai.com/",
+      "sourceName": "量子位",
+      "sourceLang": "zh",
+      "publishedAt": "2026-12-28T05:45:00.000Z",
+      "score": 12.1,
+      "selected": true
+    },
+    {
+      "id": "demo-3",
+      "title": "Show HN: Lightweight Open-Weight Chinese LLM Runs Smoothly on Laptops",
+      "summary": "无需昂贵显卡，普通笔记本断网即可流畅运行，中文写作与推理能力显著提升。",
+      "url": "https://news.ycombinator.com/",
+      "sourceName": "Hacker News AI",
+      "sourceLang": "en",
+      "publishedAt": "2026-12-28T04:10:00.000Z",
+      "score": 11.4,
+      "selected": true
+    },
+    {
+      "id": "demo-4",
+      "title": "How Lean Silicon Valley Teams Are Automating Ops With AI Agents",
+      "summary": "周报整理、会议纪要与邮件跟进全自动流转，十人小团队产出效率显著提升。",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceName": "TechCrunch AI",
+      "sourceLang": "en",
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "score": 10.8,
+      "selected": true
+    },
+    {
+      "id": "demo-5",
+      "title": "Google AI Shares New Multimodal Efficiency Benchmarks for Mobile Devices",
+      "summary": "端侧多模态推理能耗进一步下降，预计明年更多手机应用将内置离线视觉理解。",
+      "url": "https://blog.google/technology/ai/",
+      "sourceName": "Google AI 博客",
+      "sourceLang": "en",
+      "publishedAt": "2026-12-28T01:30:00.000Z",
+      "score": 9.6,
+      "selected": false
+    },
+    {
+      "id": "demo-6",
+      "title": "多款国产办公软件灰度上线文档智能体一键汇总功能",
+      "summary": "支持跨表格与 PPT 摘要提取，自动生成可直接发送的会议结论清单。",
+      "url": "https://36kr.com/",
+      "sourceName": "36氪",
+      "sourceLang": "zh",
+      "publishedAt": "2026-12-28T00:50:00.000Z",
+      "score": 8.9,
+      "selected": false
+    }
+  ]
+}
