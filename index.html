@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>kj · 机器人工程 / 编程与控制</title>
+<meta name="description" content="kj 的作品集：机器人工程大二，编程与控制、AI 工具与自动化工作流。">
+<style>
+  :root {
+    --bg: #0d1117; --card: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --accent2: #3fb950;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.7; padding: 48px 20px 64px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 2rem; margin-bottom: 8px; }
+  .tagline { color: var(--muted); font-size: 1.05rem; }
+  .tags { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    border: 1px solid var(--border); border-radius: 999px;
+    padding: 2px 12px; font-size: 0.85rem; color: var(--accent);
+  }
+  h2 { font-size: 1.25rem; margin: 36px 0 16px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px 22px; margin-bottom: 16px;
+  }
+  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .card .meta { margin-top: 10px; font-size: 0.85rem; color: var(--accent2); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>kj</h1>
+    <p class="tagline">机器人工程大二 · 对编程与控制感兴趣，正在用 AI 工具把想法做成能跑的东西。</p>
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">Unity / C#</span>
+      <span class="tag">控制与仿真</span>
+      <span class="tag">AI Agent</span>
+      <span class="tag">ComfyUI</span>
+      <span class="tag">自动化工作流</span>
+    </div>
+  </header>
+
+  <h2>项目</h2>
+
+  <div class="card">
+    <h3>CodeLabUnity — 编程学习游戏</h3>
+    <p>用 Unity 做的编程学习游戏，V1 基线通过 845 项断言校验并打包，路线 A 升级进行中。用游戏化闯关的方式学代码，关卡、输入校验、新手引导一应俱全。</p>
+    <p class="meta">Unity · C# · 进行中</p>
+  </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/leinegod/planetary-gear">行星齿轮图纸生成器</a></h3>
+    <p>Python 脚本自动生成行星齿轮组图纸（DXF + 预览图），改模数和齿数四个参数即可换一套齿轮。太阳轮 24 齿、行星轮 16 齿 ×4、内齿圈 56 齿。</p>
+    <p class="meta">Python · 参数化绘图 · <a href="https://github.com/leinegod/planetary-gear">GitHub</a></p>
+  </div>
+
+  <div class="card">
+    <h3>AI 早报自动化工作台</h3>
+    <p>AI 找素材、写带解读的脚本，本地工具配音、字幕、成片，我负责审核和发布。定位是资讯解读而非搬运，发布标注 AI 生成。</p>
+    <p class="meta">自动化流水线 · 本地 TTS · 进行中</p>
+  </div>
+
+  <div class="card">
+    <h3>倒立摆 PID 仿真</h3>
+    <p>交互式倒立摆 PID 仿真，可调 Kp/Ki/Kd、只用 P 模式和推一下测试，用来理解控制参数对系统稳定性的影响。</p>
+    <p class="meta">控制理论 · 仿真</p>
+  </div>
+
+  <h2>在学什么</h2>
+  <div class="card">
+    <p>编程与控制两条线并行：Python 和 Unity 做项目，自动控制原理打基础，下一步是 AI Agent 模型训练——从手写 ReAct agent 到工具使用微调。</p>
+  </div>
+
+  <footer>
+    <p>GitHub：<a href="https://github.com/leinegod">github.com/leinegod</a></p>
+    <p>本站由 GitHub Pages 托管，内容持续更新中。</p>
+  </footer>
+</div>
+</body>
+</html>
