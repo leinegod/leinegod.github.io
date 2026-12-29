@@ -300,13 +300,14 @@
 
     <div class="actions">
       <a id="btnMirror" class="btn btn-primary" href="https://github.com/leinegod/kj-store/releases" target="_blank" rel="noopener">
-        高速下载 KJ 商店（国内推荐）
+        高速下载 KJ 商店（第三方公共加速）
       </a>
       <a id="btnDirect" class="btn btn-secondary" href="https://github.com/leinegod/kj-store/releases" target="_blank" rel="noopener">
-        GitHub 官方直连下载
+        GitHub 官方直连下载（最安全推荐）
       </a>
     </div>
     <div id="shaLine" class="sha"></div>
+    <p class="sha" style="margin-top:6px;">提示：加速按钮使用第三方公共代理，首次安装建议优先官方直连；安装后商店内的所有更新均自动校验 SHA-256。</p>
   </section>
 
   <h2 class="section-title">商店已收录作品</h2>
@@ -366,6 +367,16 @@
       .replace(/"/g, "&quot;");
   }
 
+  function safeColor(color) {
+    const c = String(color || "").trim();
+    return /^#[0-9a-fA-F]{3,8}$/.test(c) ? c : "#2563EB";
+  }
+
+  function safeHttpsUrl(url) {
+    const u = String(url || "").trim();
+    return /^https:\/\//i.test(u) ? u : "";
+  }
+
   async function loadCatalog() {
     try {
       const resp = await fetch("./apps.json?t=" + Date.now(), { cache: "no-store" });
@@ -384,17 +395,18 @@
         document.getElementById("storeNotes").textContent =
           store.releaseNotes || "打开即可下载与更新全部原创 Android 作品。";
 
-        if (store.downloadUrl) {
-          const mirrorUrl = store.downloadUrl.startsWith("https://github.com/")
-            ? MIRROR_PREFIX + store.downloadUrl
-            : store.downloadUrl;
+        const verifiedDownloadUrl = safeHttpsUrl(store.downloadUrl);
+        if (verifiedDownloadUrl) {
+          const mirrorUrl = verifiedDownloadUrl.startsWith("https://github.com/")
+            ? MIRROR_PREFIX + verifiedDownloadUrl
+            : verifiedDownloadUrl;
           document.getElementById("btnMirror").href = mirrorUrl;
           document.getElementById("btnMirror").textContent =
-            "高速下载 KJ 商店 v" + store.versionName + (sizeText ? " (" + sizeText + ")" : "");
-          document.getElementById("btnDirect").href = store.downloadUrl;
+            "高速下载 v" + store.versionName + "（第三方公共加速" + (sizeText ? " · " + sizeText : "") + "）";
+          document.getElementById("btnDirect").href = verifiedDownloadUrl;
         }
-        if (store.sha256) {
-          document.getElementById("shaLine").textContent = "SHA-256: " + store.sha256;
+        if (store.sha256 && /^[0-9a-fA-F]{64}$/.test(store.sha256.trim())) {
+          document.getElementById("shaLine").textContent = "SHA-256: " + store.sha256.trim().toLowerCase();
         }
       }
 
@@ -406,15 +418,15 @@
       }
 
       listEl.innerHTML = apps.map(app => {
-        const color = app.accentColor || "#2563EB";
+        const color = safeColor(app.accentColor);
         const initial = (app.name || "A").trim().charAt(0).toUpperCase();
         const sizeText = formatSize(app.sizeBytes);
         const verText = app.versionName ? "v" + app.versionName : "";
         const tagsHtml = (app.tags || []).map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("");
-        const statusText = app.downloadUrl ? (verText + (sizeText ? " · " + sizeText : "")) : "即将上线";
+        const statusText = safeHttpsUrl(app.downloadUrl) ? (verText + (sizeText ? " · " + sizeText : "")) : "即将上线";
         return `
           <div class="app-card">
-            <div class="app-icon" style="background: linear-gradient(135deg, ${escapeHtml(color)}, #0f172a 180%);">${escapeHtml(initial)}</div>
+            <div class="app-icon" style="background: linear-gradient(135deg, ${color}, #0f172a 180%);">${escapeHtml(initial)}</div>
             <div class="app-info">
               <div class="app-name">${escapeHtml(app.name)}</div>
               <div class="app-tagline">${escapeHtml(app.tagline || app.description || "")}</div>

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:37:28+08:00",
+  "updatedAt": "2026-12-29T18:48:38+08:00",
   "store": {
     "name": "KJ 商店",
     "packageName": "com.leinegod.kjstore",
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/kj-store-v1.1.0/kj-store-v1.1.0.apk",
-    "sha256": "639728d35bba8254d763e758fc7009274e65bd7d41d8c7461c285c422952bf1a",
-    "sizeBytes": 11382071,
+    "versionCode": 3,
+    "versionName": "1.1.1",
+    "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/kj-store-v1.1.1/kj-store-v1.1.1.apk",
+    "sha256": "272c840c8206b53557fe43d11b059de0dee7edd4ea963a6d786f9cd2d47ebe9b",
+    "sizeBytes": 11382067,
     "releasedAt": "2026-12-29",
-    "releaseNotes": "面向用户正式版 v1.1.0：默认开启国内高速下载线路与自动容错回退、新增作品分类筛选与一键分享、精简设置项并折叠高级选项。"
+    "releaseNotes": "安全加固版 v1.1.1：关闭明文 HTTP 与备份、强制 64 位 SHA-256 校验与安装包包名校验、强制 HTTPS 链接白名单。"
   },
   "apps": [
     {
