@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:58:53+08:00",
+  "updatedAt": "2026-12-29T19:08:06+08:00",
   "store": {
     "name": "KJ 商店",
     "packageName": "com.leinegod.kjstore",
@@ -67,14 +67,14 @@
       "tags": [
         "游戏"
       ],
-      "versionCode": 2,
-      "versionName": "1.1.0",
+      "versionCode": 3,
+      "versionName": "1.2.0",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/milk-frog-naruto-v1.1.0/milk-frog-naruto-v1.1.0.apk",
-      "sha256": "fcff5ffcdb73e76b06ef5c975d3e540a233f1b136d6c5529745fde2f85e9f08f",
-      "sizeBytes": 99183,
+      "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/milk-frog-naruto-v1.2.0/milk-frog-naruto-v1.2.0.apk",
+      "sha256": "927648c71ea3505949750174b8e1fa48190d07f3dbfd16f1963069aa0bc30193",
+      "sizeBytes": 111471,
       "releasedAt": "2026-12-29",
-      "releaseNotes": "首次正式上架（v1.1.0）",
+      "releaseNotes": "v1.2.0：新增4位角色共8名奶蛙忍者（我爱罗/鼬/卡卡西/洛克）及进阶机制与专属台词；新增解术散、扦插、查克拉3秘卷与熊猫、鲛鲨、幻蜃3通灵；新增退出对局与安卓返回键适配、1.5s替身无敌与控向替身、8s霸体与HUD替身CD/保护槽/浮动摇杆，以及本地忍界段位赛。",
       "sourceUrl": "https://github.com/leinegod"
     }
   ]
