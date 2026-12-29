@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:48:38+08:00",
+  "updatedAt": "2026-12-29T18:58:53+08:00",
   "store": {
     "name": "KJ 商店",
     "packageName": "com.leinegod.kjstore",
@@ -46,14 +46,14 @@
       "tags": [
         "游戏"
       ],
-      "versionCode": 8,
-      "versionName": "1.1.6",
+      "versionCode": 9,
+      "versionName": "1.1.7",
       "minSdk": 24,
-      "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/milk-frog-arena-v1.1.6/milk-frog-arena-v1.1.6.apk",
-      "sha256": "b5bbb657b276c4877ab43c76c311a917e06760136106fea6b1595090c68ea1c3",
+      "downloadUrl": "https://github.com/leinegod/kj-store/releases/download/milk-frog-arena-v1.1.7/milk-frog-arena-v1.1.7.apk",
+      "sha256": "e0c09979b4a35ad516b65713c2426a9a7c054f467121209deb84af15618f98ff",
       "sizeBytes": 116054,
       "releasedAt": "2026-12-29",
-      "releaseNotes": "首次正式上架（v1.1.6）",
+      "releaseNotes": "v1.1.7 更新：闪现改为类似王者的独立技能轮盘施法，支持拖动瞄准任意方向、金色固定距离落点指示器与拖至取消区取消，轻点快放改为智能瞄准，不再跟随移动轮盘朝向。",
       "sourceUrl": "https://github.com/leinegod"
     },
     {
